@@ -9,7 +9,7 @@ async function obtenerTitulosDePosts(): Promise<string[]> {
         const title = response.data.map(post => "\n" + post.title);
         return title;
     }catch(error){
-        console.error("No coge bien los datos")
+        console.error("No coge bien los datoz")
     }   
 }
  
